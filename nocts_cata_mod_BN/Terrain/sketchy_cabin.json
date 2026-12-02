@@ -241,8 +241,8 @@
       },
       "mapping": {
         "B": { "items": [ { "item": "bed", "chance": 75 } ] },
-        "S": { "items": [ { "item": "sketchy_cabin_gore", "chance": 75 }, { "item": "sketchy_cabin_gore", "chance": 50 } ] },
-        "&": { "items": [ { "item": "sketchy_cabin_ashes", "chance": 75 }, { "item": "sketchy_cabin_ashes", "chance": 50 } ] }
+        "S": { "items": [ { "item": "lab_dissection_leftovers", "chance": 75 }, { "item": "lab_dissection_leftovers", "chance": 50 } ] },
+        "&": { "items": [ { "item": "lab_body_disposal", "chance": 75 }, { "item": "lab_body_disposal", "chance": 50 } ] }
       },
       "place_toilets": [ { "x": 18, "y": 2 }, { "x": 22, "y": 2 }, { "x": 20, "y": 14 }, { "x": 18, "y": 21 }, { "x": 22, "y": 21 } ],
       "place_loot": [
