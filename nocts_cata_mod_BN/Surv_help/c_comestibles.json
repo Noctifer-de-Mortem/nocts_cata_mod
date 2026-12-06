@@ -6,7 +6,6 @@
     "name": { "str": "gasoline synthesizing blob glob" },
     "weight": "276 g",
     "color": "light_red",
-    "addiction_type": "none",
     "use_action": "POISON",
     "comestible_type": "FOOD",
     "symbol": "%",
