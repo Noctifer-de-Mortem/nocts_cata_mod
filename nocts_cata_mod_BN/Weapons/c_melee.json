@@ -2,10 +2,10 @@
   {
     "type": "TOOL",
     "id": "unbio_bladed_weapon",
-    "name": { "str": "repurposed monomolecular knife" },
+    "name": { "str": "repurposed monomolecular blade" },
     "category": "weapons",
-    "weapon_category": [ "KNIVES", "BIONIC_WEAPONRY", "BIONIC_SWORDS" ],
-    "description": "A foot-long knife made from high-tech alloy and edged with bonded nanocrystals, salvaged from a CBM.  A welded metal handle and handguard allow you to hold it without slicing your hand open.",
+    "weapon_category": [ "BIONIC_WEAPONRY", "BIONIC_SWORDS", "SHORT_SWORDS" ],
+    "description": "A 30cm-long blade made from high-tech alloy and edged with bonded nanocrystals, salvaged from a CBM.  A welded metal handle and handguard allow you to hold it without slicing your hand open.",
     "weight": "250 g",
     "volume": "1 L",
     "price": "60 USD",
@@ -17,10 +17,17 @@
     "techniques": [ "WBLOCK_2" ],
     "attacks": [
       {
-        "id": "STRIKE",
+        "id": "CUT",
         "to_hit": 2,
         "damage": {
           "values": [ { "damage_type": "bash", "amount": 4 }, { "damage_type": "cut", "amount": 32, "armor_penetration": 16 } ]
+        }
+      },
+      {
+        "id": "THRUST",
+        "to_hit": 2,
+        "damage": {
+          "values": [ { "damage_type": "bash", "amount": 4 }, { "damage_type": "stab", "amount": 32, "armor_penetration": 16 } ]
         }
       }
     ],
@@ -39,7 +46,7 @@
     "name": { "str": "repurposed monomolecular sword" },
     "category": "weapons",
     "weapon_category": [ "BIONIC_WEAPONRY", "BIONIC_SWORDS", "1H_SWORDS" ],
-    "description": "A yard-long sword made from high-tech alloy and edged with bonded nanocrystals, salvaged from a CBM.  A welded metal handle and handguard allow you to hold it without slicing your hand open.",
+    "description": "A meter-long sword made from high-tech alloy and edged with bonded nanocrystals, salvaged from a CBM.  A welded metal handle and handguard allow you to hold it without slicing your hand open.",
     "weight": "450 g",
     "volume": "2500 ml",
     "price": "120 USD",
@@ -51,10 +58,17 @@
     "techniques": [ "RAPID", "WBLOCK_2" ],
     "attacks": [
       {
-        "id": "STRIKE",
+        "id": "CUT",
         "to_hit": 2,
         "damage": {
           "values": [ { "damage_type": "bash", "amount": 4 }, { "damage_type": "cut", "amount": 44, "armor_penetration": 32 } ]
+        }
+      },
+      {
+        "id": "THRUST",
+        "to_hit": 2,
+        "damage": {
+          "values": [ { "damage_type": "bash", "amount": 4 }, { "damage_type": "stab", "amount": 44, "armor_penetration": 32 } ]
         }
       }
     ],
@@ -119,9 +133,9 @@
     "type": "TOOL",
     "id": "flesh_knife",
     "category": "weapons",
-    "weapon_category": [ "KNIVES", "BIONIC_WEAPONRY", "BIONIC_SWORDS" ],
+    "weapon_category": [ "SHORT_SWORDS", "BIONIC_WEAPONRY", "BIONIC_SWORDS" ],
     "name": { "str": "biological blade" },
-    "description": "A foot-long knife made from metal enclosed with flesh and bone.  Its blade consists of razor sharp saw-like protrusions, with a bone handle that fits well in the hand.  Holding it brings strange whispers to the back of your mind, as though it has a will of its own.",
+    "description": "A 30cm-long knife made from metal enclosed with flesh and bone.  Its blade consists of razor sharp saw-like protrusions, with a bone handle that fits well in the hand.  Holding it brings strange whispers to the back of your mind, as though it has a will of its own.",
     "weight": "220 g",
     "volume": "500 ml",
     "price": "5800 USD",
@@ -131,9 +145,18 @@
     "looks_like": "flesh_blade",
     "material": [ "flesh", "superalloy" ],
     "techniques": [ "WBLOCK_1", "PRECISE", "RAPID" ],
-    "bashing": 2,
-    "cutting": 18,
-    "to_hit": 3,
+    "attacks": [
+      {
+        "id": "CUT",
+        "to_hit": 3,
+        "damage": { "values": [ { "damage_type": "bash", "amount": 2 }, { "damage_type": "cut", "amount": 18 } ] }
+      },
+      {
+        "id": "THRUST",
+        "to_hit": 3,
+        "damage": { "values": [ { "damage_type": "bash", "amount": 2 }, { "damage_type": "stab", "amount": 18 } ] }
+      }
+    ],
     "flags": [ "UNBREAKABLE_MELEE", "UNARMED_WEAPON", "MAGIC_FOCUS", "SHEATH_KNIFE" ],
     "qualities": [ [ "CUT", 1 ], [ "BUTCHER", 10 ] ],
     "relic_data": {
@@ -160,7 +183,7 @@
     "category": "weapons",
     "weapon_category": [ "BIONIC_WEAPONRY", "BIONIC_SWORDS", "1H_SWORDS" ],
     "name": { "str": "biological sword" },
-    "description": "A yard-long sword of metal, enclosed in flesh and bone, including a protective hilt framed with tough sinews.  Grown from a smaller sample, holding it brings a strange sense of power beyond what it used to.  It feels almost like a living being with a mind of its own, one that lusts for blood.",
+    "description": "A meter-long sword of metal, enclosed in flesh and bone, including a protective hilt framed with tough sinews.  Grown from a smaller sample, holding it brings a strange sense of power beyond what it used to.  It feels almost like a living being with a mind of its own, one that lusts for blood.",
     "weight": "680 g",
     "volume": "1500 ml",
     "price": "5800 USD",
@@ -170,9 +193,18 @@
     "looks_like": "bio_sword_weapon",
     "material": [ "flesh", "superalloy" ],
     "techniques": [ "WBLOCK_2", "PRECISE", "RAPID" ],
-    "bashing": 2,
-    "cutting": 25,
-    "to_hit": 2,
+    "attacks": [
+      {
+        "id": "CUT",
+        "to_hit": 2,
+        "damage": { "values": [ { "damage_type": "bash", "amount": 2 }, { "damage_type": "cut", "amount": 25 } ] }
+      },
+      {
+        "id": "THRUST",
+        "to_hit": 2,
+        "damage": { "values": [ { "damage_type": "bash", "amount": 2 }, { "damage_type": "stab", "amount": 25 } ] }
+      }
+    ],
     "flags": [ "UNBREAKABLE_MELEE", "UNARMED_WEAPON", "MAGIC_FOCUS", "SHEATH_SWORD" ],
     "qualities": [ [ "CUT", 1 ], [ "BUTCHER", 10 ] ],
     "relic_data": {
@@ -220,9 +252,22 @@
     "weight": "750 g",
     "volume": "1 L",
     "price_postapoc": "15 USD",
-    "to_hit": 1,
-    "bashing": 2,
-    "cutting": 20,
+    "attacks": [
+      {
+        "id": "CUT",
+        "to_hit": 1,
+        "damage": {
+          "values": [ { "damage_type": "bash", "amount": 2 }, { "damage_type": "cut", "amount": 20, "armor_penetration": 10 } ]
+        }
+      },
+      {
+        "id": "THRUST",
+        "to_hit": 1,
+        "damage": {
+          "values": [ { "damage_type": "bash", "amount": 2 }, { "damage_type": "stab", "amount": 20, "armor_penetration": 10 } ]
+        }
+      }
+    ],
     "flags": [ "UNARMED_WEAPON", "DURABLE_MELEE", "SHEATH_KNIFE" ],
     "qualities": [ [ "CUT", 1 ], [ "CUT_FINE", 4 ], [ "BUTCHER", 25 ] ]
   },
@@ -238,9 +283,20 @@
     "volume": "4 L",
     "price": "55 USD",
     "price_postapoc": "20 USD",
-    "to_hit": -1,
-    "bashing": 20,
-    "cutting": 45,
+    "//": "Long enough that it can cut or thrust at range, but limited to cutting when up close.",
+    "attacks": [
+      {
+        "id": "CUT",
+        "to_hit": -1,
+        "damage": { "values": [ { "damage_type": "bash", "amount": 20 }, { "damage_type": "cut", "amount": 45 } ] }
+      },
+      {
+        "id": "THRUST",
+        "to_hit": -1,
+        "min_range": 2,
+        "damage": { "values": [ { "damage_type": "bash", "amount": 20 }, { "damage_type": "stab", "amount": 45 } ] }
+      }
+    ],
     "material": "steel",
     "symbol": "/",
     "color": "light_gray",
