@@ -375,9 +375,18 @@
     "flags": [ "STAB", "DURABLE_MELEE", "SHEATH_KNIFE", "COMBAT_NPC_USE" ],
     "weight": "638 g",
     "volume": "1250 ml",
-    "bashing": 8,
-    "cutting": 6,
-    "to_hit": -1,
+    "attacks": [
+      {
+        "id": "CUT",
+        "to_hit": -1,
+        "damage": { "values": [ { "damage_type": "bash", "amount": 8 }, { "damage_type": "cut", "amount": 6 } ] }
+      },
+      {
+        "id": "THRUST",
+        "to_hit": -1,
+        "damage": { "values": [ { "damage_type": "bash", "amount": 8 }, { "damage_type": "stab", "amount": 6 } ] }
+      }
+    ],
     "charges_per_use": 100,
     "ammo": [ "battery" ],
     "category": "weapons",
@@ -412,6 +421,17 @@
     "//": "Roughly +25% electric damage",
     "attacks": [
       {
+        "id": "CUT",
+        "to_hit": -1,
+        "damage": {
+          "values": [
+            { "damage_type": "bash", "amount": 8 },
+            { "damage_type": "cut", "amount": 6 },
+            { "damage_type": "electric", "amount": 4 }
+          ]
+        }
+      },
+      {
         "id": "THRUST",
         "to_hit": -1,
         "damage": {
@@ -440,9 +460,18 @@
     "flags": [ "STAB", "DURABLE_MELEE", "COMBAT_NPC_USE" ],
     "weight": "1276 g",
     "volume": "2500 ml",
-    "bashing": 16,
-    "cutting": 12,
-    "to_hit": -1,
+    "attacks": [
+      {
+        "id": "CUT",
+        "to_hit": -1,
+        "damage": { "values": [ { "damage_type": "bash", "amount": 16 }, { "damage_type": "cut", "amount": 12 } ] }
+      },
+      {
+        "id": "THRUST",
+        "to_hit": -1,
+        "damage": { "values": [ { "damage_type": "bash", "amount": 16 }, { "damage_type": "stab", "amount": 12 } ] }
+      }
+    ],
     "//": "Tazer use action can't really be tweaked to justify power consumption changing, since no dual-tazing.  Plus, battery amounts mean keeping it an even 100 is sanest.",
     "charges_per_use": 100,
     "ammo": [ "battery" ],
@@ -478,6 +507,17 @@
     "//": "Roughly +25% electric damage",
     "attacks": [
       {
+        "id": "CUT",
+        "to_hit": -1,
+        "damage": {
+          "values": [
+            { "damage_type": "bash", "amount": 16 },
+            { "damage_type": "cut", "amount": 12 },
+            { "damage_type": "electric", "amount": 7 }
+          ]
+        }
+      },
+      {
         "id": "THRUST",
         "to_hit": -1,
         "damage": {
@@ -490,7 +530,7 @@
       }
     ],
     "extend": { "flags": [ "TRADER_AVOID", "COMBAT_NPC_ON" ] },
-    "power_draw": 500000
+    "power_draw": 100000
   },
   {
     "id": "can_forge",
@@ -568,9 +608,18 @@
     "material": [ "steel" ],
     "weight": "800 g",
     "volume": "250 ml",
-    "bashing": 4,
-    "cutting": 8,
-    "to_hit": -1,
+    "attacks": [
+      {
+        "id": "CUT",
+        "to_hit": -1,
+        "damage": { "values": [ { "damage_type": "bash", "amount": 4 }, { "damage_type": "cut", "amount": 8 } ] }
+      },
+      {
+        "id": "THRUST",
+        "to_hit": -1,
+        "damage": { "values": [ { "damage_type": "bash", "amount": 4 }, { "damage_type": "stab", "amount": 8 } ] }
+      }
+    ],
     "qualities": [ [ "CUT", 1 ], [ "CUT_FINE", 1 ], [ "BUTCHER", 18 ] ],
     "flags": [ "FRAGILE_MELEE", "STAB", "SHEATH_KNIFE" ]
   },
