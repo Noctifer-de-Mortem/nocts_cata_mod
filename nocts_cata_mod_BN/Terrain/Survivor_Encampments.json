@@ -151,8 +151,8 @@
         "                        ",
         "                        "
       ],
-      "palettes": [ "roof_palette" ],
-      "terrain": { ",": "t_thatch_roof", "=": "t_flat_roof" }
+      "terrain": { ".": "t_flat_roof", "=": "t_flat_roof", " ": "t_open_air", ",": "t_thatch_roof" },
+      "furniture": { "=": "f_vent_pipe" }
     }
   },
   {
@@ -347,8 +347,7 @@
         "                        ",
         "                        "
       ],
-      "palettes": [ "roof_palette" ],
-      "terrain": { ",": "t_metal_flat_roof" }
+      "terrain": { ".": "t_flat_roof", " ": "t_open_air", ",": "t_metal_flat_roof" }
     }
   },
   {
@@ -517,8 +516,8 @@
         "                        ",
         "                        "
       ],
-      "palettes": [ "roof_palette" ],
-      "terrain": { "=": "t_flat_roof" }
+      "terrain": { ".": "t_flat_roof", "=": "t_flat_roof", " ": "t_open_air" },
+      "furniture": { "=": "f_vent_pipe" }
     }
   },
   {
@@ -679,8 +678,8 @@
         "                        ",
         "                        "
       ],
-      "palettes": [ "roof_palette" ],
-      "terrain": { "=": "t_flat_roof" }
+      "terrain": { ".": "t_flat_roof", "=": "t_flat_roof", " ": "t_open_air" },
+      "furniture": { "=": "f_vent_pipe" }
     }
   },
   {
@@ -879,8 +878,8 @@
         "                        ",
         "                        "
       ],
-      "palettes": [ "roof_palette" ],
-      "terrain": { ",": "t_thatch_roof", "=": "t_flat_roof" }
+      "terrain": { ".": "t_flat_roof", "=": "t_flat_roof", " ": "t_open_air", ",": "t_thatch_roof" },
+      "furniture": { "=": "f_vent_pipe" }
     }
   },
   {
