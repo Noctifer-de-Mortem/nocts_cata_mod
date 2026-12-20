@@ -35,8 +35,8 @@
     "flags": [ "NO_EXPLOSION_VFX", "SILENT", "RANDOM_DURATION" ],
     "effect": "target_attack",
     "effect_str": "rtg_induction_radiation",
-    "min_duration": 500,
-    "max_duration": 1000
+    "min_duration": "5 seconds",
+    "max_duration": "10 seconds"
   },
   {
     "id": "c_flesh_hit_effect",
@@ -46,8 +46,8 @@
     "description": "Otherworldly adrenaline.  Keep the pressure up and you should be fine.",
     "valid_targets": [ "self" ],
     "flags": [ "NO_EXPLOSION_VFX", "SILENT", "RANDOM_DURATION" ],
-    "min_duration": 18500,
-    "max_duration": 19500,
+    "min_duration": "185 seconds",
+    "max_duration": "195 seconds",
     "effect": "target_attack",
     "effect_str": "adrenaline_bioweapon"
   },
@@ -81,8 +81,8 @@
     "message": "",
     "valid_targets": [ "self" ],
     "flags": [ "NO_EXPLOSION_VFX", "RANDOM_DURATION", "SILENT" ],
-    "min_duration": 90000,
-    "max_duration": 180000,
+    "min_duration": "15 minutes",
+    "max_duration": "30 minutes",
     "effect": "target_attack",
     "effect_str": "adrenaline",
     "extra_effects": [ { "id": "c_biostim_side_effects", "hit_self": true }, { "id": "c_biostim_pain", "hit_self": true } ]
@@ -95,8 +95,8 @@
     "message": "",
     "valid_targets": [ "self" ],
     "flags": [ "NO_EXPLOSION_VFX", "SILENT" ],
-    "min_duration": 720000,
-    "max_duration": 720000,
+    "min_duration": "2 hours",
+    "max_duration": "2 hours",
     "effect": "target_attack",
     "effect_str": "biostim_side_effects"
   },
