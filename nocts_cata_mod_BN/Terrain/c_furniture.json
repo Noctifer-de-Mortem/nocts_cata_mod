@@ -2,7 +2,7 @@
   {
     "type": "furniture",
     "id": "f_surv_station",
-    "looks_like": "surv_station",
+    "looks_like": "f_craftrig",
     "name": "grid survivor's station",
     "symbol": "&",
     "description": "A makeshift vehicle mountable station comprised of many utilities, all compressed into a single unit.  Draws power from the electrical grid, combining the functions of a kitchen unit, forge, welding rig, FOODCO kitchen buddy, and a chemistry lab.  Has no cargo space due to all the components it is made out of.",
